@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Active</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Reset básico */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: #a6192e; /* Color bordó */
+        font-family: Arial, sans-serif;
+        padding: 20px;
+    }
+
+    .titulo {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .titulo h2 {
+        color: white;
+        font-size: 28px;
+        letter-spacing: 2px;
+    }
+
+    /* Contenedor general */
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px; /* Más espacio entre tarjetas */
+    }
+
+    /* Tarjetas de producto más grandes */
+    .card {
+        background-color: white;
+        border-radius: 16px;
+        padding: 30px;
+        max-width: 350px; /* Antes era 300px */
+        width: 100%;
+        text-align: center;
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+        flex: 1 1 calc(100% - 60px); /* 1 por fila mobile */
+    }
+
+    .card img {
+        width: 100%;
+        border-radius: 10px;
+        margin-bottom: 20px;
+    }
+
+    .card h3 {
+        font-size: 18px;
+        margin-bottom: 12px;
+        color: #333;
+    }
+
+    .card p {
+        font-weight: bold;
+        margin-bottom: 12px;
+        font-size: 16px;
+    }
+
+    .card button {
+        background-color: #a6192e;
+        color: white;
+        border: none;
+        padding: 12px 28px;
+        border-radius: 30px;
+        font-size: 14px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+
+    .card button:hover {
+        background-color: #a6192e;
+    }
+
+    /* Tablet: 2 por fila */
+    @media (min-width: 600px) {
+        .card {
+        flex: 1 1 calc(50% - 60px);
+        }
+    }
+
+    /* Desktop: 3 por fila */
+    @media (min-width: 900px) {
+        .card {
+        flex: 1 1 calc(33.33% - 60px);
+        }
+    }
+
+    footer {
+      background-color: #a6192e;
+      color: white;
+      text-align: center;
+      padding: 40px 20px 60px;
+      margin-top: 60px;
+    }
+
+    footer p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .boton-red {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px 20px;
+      background-color: white;
+      color: #a6192e;
+      text-decoration: none;
+      border-radius: 25px;
+      font-weight: bold;
+      transition: background-color 0.3s;
+    }
+
+    .boton-red:hover {
+      background-color: #f2f2f2;
+    }
+
+  </style>
+</head>
+<body>
+    <div class="titulo">
+        <h2>ACTIVE</h2>
+        <br>
+    </div>
+  <main class="container">
+    <!-- Tarjeta 1 -->
+    <div class="card">
+      <img src="imagenes/b1.webp" alt="Top doreen">
+      <h3>Top doreen</h3>
+      <p>$69.900</p>
+      <button>COMPRAR</button>
+    </div>
+
+    <!-- Tarjeta 2 -->
+    <div class="card">
+      <img src="imagenes/b2.webp" alt="Calza 7/8 doreen">
+      <h3>Calza 7/8 doreen</h3>
+      <p>$89.900</p>
+      <button>COMPRAR</button>
+    </div>
+
+    <!-- Tarjeta 3 -->
+    <div class="card">
+      <img src="imagenes/b3.webp" alt="Calza biker doreen">
+      <h3>Calza biker doreen</h3>
+      <p>$69.900</p>
+      <button>COMPRAR</button>
+    </div>
+     <!-- Tarjeta 4 -->
+    <div class="card">
+      <img src="imagenes/b4.webp" alt="Campera jana">
+      <h3>Campera jana</h3>
+      <p>$129.000</p>
+      <button>COMPRAR</button>
+    </div>
+
+    <!-- Tarjeta 5 -->
+    <div class="card">
+      <img src="imagenes/b5.webp" alt="Short jana">
+      <h3>Short jana</h3>
+      <p>$69.900</p>
+      <button>COMPRAR</button>
+    </div>
+
+    <!-- Tarjeta 6 -->
+    <div class="card">
+      <img src="imagenes/b6.webp" alt="Musculosa shanti">
+      <h3>Musculosa shanti</h3>
+      <p>59.900</p>
+      <button>COMPRAR</button>
+    </div>
+     <!-- Tarjeta 7 -->
+    <div class="card">
+      <img src="imagenes/b7.webp" alt="Calza 7/8 nadis">
+      <h3>Calza 7/8 nadis</h3>
+      <p>99.900</p>
+      <button>COMPRAR</button>
+    </div>
+
+    <!-- Tarjeta 8 -->
+    <div class="card">
+      <img src="imagenes/b8.webp" alt="Buzo joy">
+      <h3>Buzo joy</h3>
+      <p>$129.000</p>
+      <button>COMPRAR</button>
+    </div>
+
+    <!-- Tarjeta 9 -->
+    <div class="card">
+      <img src="imagenes/b9.webp" alt="Palazzo joy">
+      <h3>Palazzo joy</h3>
+      <p>$129.000</p>
+      <button>COMPRAR</button>
+    </div>
+
+  </main>
+</body>
+<footer>
+    <p>¡Seguinos!</p>
+    <a href="https://www.instagram.com/carocuoreoficial?igsh=NDB6MXQxODVid3Bq" target="_blank" class="boton-red">Instagram</a>
+    <a href="https://www.facebook.com/clubcarocuore" target="_blank" class="boton-red">Facebook</a>
+    <a href="https://www.youtube.com/user/clubcarocuore" target="_blank" class="boton-red">Youtube</a>
+    <a href="https://ar.pinterest.com/carocuoreoficial/" target="_blank" class="boton-red">Pinterest</a>
+    <br>
+    <a href="https://www.google.com/search?sca_esv=afe05da156796075&tbm=lcl&sxsrf=AE3TifO4G5ka7cvdWid6vkr-ng-CzMw_Jg:1759632690765&q=locales+caro+cuore&rflfq=1&num=10&sa=X&sqi=2&ved=2ahUKEwjJpN_LhoyQAxVigWEGHYnOMn0QjGp6BAgiEAE&biw=847&bih=668&dpr=2#rlfi=hd:;si:;mv:[[-33.9177872,-55.502436599999996],[-43.7830952,-65.8677064]];tbs:lrf:!1m4!1u3!2m2!3m1!1e1!2m1!1e3!3sIAE,lf:1,lf_ui:3" target="_blank" class="boton-red">Locales</a>
+
+  </footer>
+
+</html>

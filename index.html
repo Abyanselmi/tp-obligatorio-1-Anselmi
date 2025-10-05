@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CaroCuore</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #a6192e;
+    }
+
+    header {
+      background-color: #a6192e;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-container img {
+      max-height: 35px;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+    }
+
+    .social-icons img {
+      width: 18px;
+      height: 18px;
+    }
+
+    .section-title {
+      background-color: #a6192e;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .parrafo {
+      color: #ffffff;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+      font-size: 16px;
+      text-align: center;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    @media (min-width: 600px) {
+      .card-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 900px) {
+      .card-container {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .card {
+      background-color: #ffffff;
+      border-radius: 15px;
+      padding: 15px;
+      text-align: center;
+      width: 100%;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .boton {
+      display: inline-block;
+      background-color: #a6192e;
+      color: #ffffff;
+      border: none;
+      border-radius: 20px;
+      padding: 8px 20px;
+      font-weight: bold;
+      margin-top: 15px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    footer {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #630917;
+  color: white;
+}
+
+footer p {
+  margin: 10px 0;
+}
+
+.boton-red {
+  display: inline-block;
+  margin: 10px 10px;
+  padding: 10px 20px;
+  background-color: white;
+  color: #a6192e;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.boton-red:hover {
+  background-color: #f2f2f2;
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-container">
+      <img src="imagenes/cc.png" alt="Logo CaroCuore" />
+    </div>
+  </header>
+
+  <div class="section-title">NUESTROS PRODUCTOS</div>
+
+  <div class="card-container">
+    <div class="card">
+      <img src="imagenes/uno.jpg" alt="Cajas con productos">
+      <a href="newin.html" class="boton">NEW IN</a>
+    </div>
+
+    <div class="card">
+      <img src="imagenes/dos.jpg" alt="Verano en blanco">
+      <a href="beachwear.html" class="boton">BEACHWEAR</a>
+    </div>
+
+    <div class="card">
+      <img src="imagenes/tres.jpg" alt="Shop ahora blanco">
+      <a href="ri.html" class="boton">ROPA INTERIOR</a>
+    </div>
+
+    <div class="card">
+      <img src="imagenes/cuatro.jpg" alt="Romántica y primaveral">
+      <a href="sandh.html" class="boton">SLEEPWEAR & HOMEWEAR</a>
+    </div>
+
+    <div class="card">
+      <img src="imagenes/cinco.jpg" alt="Ropa deportiva">
+      <a href="perfectbasics.html" class="boton">PERFECT BASICS</a>
+    </div>
+
+    <div class="card">
+      <img src="imagenes/seis.jpg" alt="Perfume y corazones">
+      <a href="active.html" class="boton">ACTIVE</a>
+    </div>
+  </div>
+
+  <div class="section-title">NUESTRA HISTORIA</div>
+
+  <div class="parrafo">
+    <p>
+      En Caro Cuore llevamos más de cinco décadas acompañando a mujeres en su día a día, desde 1967. Nacimos con una visión clara: crear lencería que combine diseño, comodidad y estilo, elevando la autoestima y el bienestar de quienes nos eligen.
+      <br><br>
+      A lo largo de los años, fuimos creciendo y evolucionando, pero siempre manteniendo nuestra esencia: la pasión por el detalle, la calidad y el romanticismo que nos caracteriza. Nos inspiramos en la elegancia europea, adaptándola a la mujer real, auténtica y moderna.
+      <br><br>
+      Hoy, nuestra propuesta abarca mucho más que ropa interior. Ofrecemos pijamas, homewear, y accesorios diseñados para que cada momento del día se viva con suavidad, belleza y confianza. Estamos presentes en todo el país y en varios puntos de Latinoamérica, tanto en tiendas físicas como a través de nuestra tienda online.
+      <br><br>
+      Somos Caro Cuore. Creemos que cada prenda puede ser una forma de expresar quién sos. Gracias por dejarnos ser parte de tu historia.
+    </p>
+  </div>
+
+  <footer>
+    <p>¡Seguinos!</p>
+    <a href="https://www.instagram.com/carocuoreoficial?igsh=NDB6MXQxODVid3Bq" target="_blank" class="boton-red">Instagram</a>
+    <a href="https://www.facebook.com/clubcarocuore" target="_blank" class="boton-red">Facebook</a>
+    <a href="https://www.youtube.com/user/clubcarocuore" target="_blank" class="boton-red">Youtube</a>
+    <a href="https://ar.pinterest.com/carocuoreoficial/" target="_blank" class="boton-red">Pinterest</a>
+    <br>
+    <a href="https://www.google.com/search?sca_esv=afe05da156796075&tbm=lcl&sxsrf=AE3TifO4G5ka7cvdWid6vkr-ng-CzMw_Jg:1759632690765&q=locales+caro+cuore&rflfq=1&num=10&sa=X&sqi=2&ved=2ahUKEwjJpN_LhoyQAxVigWEGHYnOMn0QjGp6BAgiEAE&biw=847&bih=668&dpr=2#rlfi=hd:;si:;mv:[[-33.9177872,-55.502436599999996],[-43.7830952,-65.8677064]];tbs:lrf:!1m4!1u3!2m2!3m1!1e1!2m1!1e3!3sIAE,lf:1,lf_ui:3" target="_blank" class="boton-red">Locales</a>
+
+  </footer>
+
+</body>
+</html>
